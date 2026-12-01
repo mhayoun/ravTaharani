@@ -14,9 +14,9 @@
     "date_source": "drive_created",
     "needs_review": false,
     "duration_seconds": 2830,
+    "thumbnail": "/thumbnails/1asH3-GzxnWc1ucdojfTf1ISe2WqBP6z6.jpg",
     "category": "חגים",
     "subcategory": "חנוכה",
-    "thumbnail": "/thumbnails/1asH3-GzxnWc1ucdojfTf1ISe2WqBP6z6.jpg",
     "url": "https://www.googleapis.com/drive/v3/files/1asH3-GzxnWc1ucdojfTf1ISe2WqBP6z6?alt=media"
   },
   {
@@ -113,6 +113,14 @@
     "category": "זוהר הקדוש",
     "subcategory": null,
     "url": "https://www.googleapis.com/drive/v3/files/1hEUI0o68iiNkJ76hfu_hH5n2c2OIWU3w?alt=media"
+  },
+  {
+    "title": "האם לבקר חולים זו מצוה מהתורה? מרתק! ¤ הדיין הרב אבישי טהרני ¤ כ\"ב חשון תשפ\"ז (2.11.2026)",
+    "url": "https://www.youtube.com/watch?v=akM--vKiaBM",
+    "category": "כללי",
+    "type": "video",
+    "upload_date": "20261102",
+    "subcategory": "כללי - שונות"
   },
   {
     "title": "מצוות ביקור חולים בבית הכנסת \"תורת דוד\", כ\"ב במרחשון תשפ\"ז",
