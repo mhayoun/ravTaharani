@@ -77,6 +77,14 @@
     "url": "https://www.googleapis.com/drive/v3/files/1pjjBWkllja7VpQgLX6_zshcHgstEsD6a?alt=media"
   },
   {
+    "title": "ההבדלים בין הרמב\"ם למנהג אשכנז בהדלקת החנוכיה ¤ הדיין הרב אבישי טהרני ¤ כ\"ט חשון תשפ\"ז (9.11.2026)",
+    "url": "https://www.youtube.com/watch?v=p6hjYpMrVdU",
+    "category": "כללי",
+    "type": "video",
+    "upload_date": "20261109",
+    "subcategory": "כללי - שונות"
+  },
+  {
     "title": "הדלקת נרות חנוכה, וסגולות מיוחדות, ומעשה ברבי חי טייב בית הכנסת \"תורת דוד\" · כ\"ט במרחשוון תשפ\"ז",
     "type": "audio",
     "source": "drive",
@@ -1086,10 +1094,10 @@
   {
     "title": "כתב את מנין הימים האם יכול לספור בברכה? ¤ הדיין הרב אבישי טהרני ¤ י\"ב אייר תשפ\"ו (29.4.2026)",
     "url": "https://www.youtube.com/watch?v=wtJhuXMgQtk",
-    "category": "חגים",
+    "category": "הלכה",
     "type": "video",
     "upload_date": "20260429",
-    "subcategory": "מועדים - כללי"
+    "subcategory": "הלכות ברכות - שונות"
   },
   {
     "title": "עסיס רימונים שבועות שלם לדפוס עם כתר תורה-1",
@@ -6046,14 +6054,6 @@
     "alt_source": "kolbarama"
   },
   {
-    "title": "הרהור בספירת העומר - הדיין הרב אבישי טהרני שליט\"א",
-    "url": "https://www.youtube.com/watch?v=LeBuayXlwhU",
-    "category": "חגים",
-    "type": "video",
-    "upload_date": "20200504",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
-  },
-  {
     "title": "האם לומר מצות עשה על ספירת העומר? הדיין הרב אבישי טהרני שליט\"א",
     "url": "https://www.youtube.com/watch?v=fty4ay9G004",
     "category": "חגים",
@@ -6064,6 +6064,14 @@
   {
     "title": "למה מתפללים שיבנה בית המקדש בספירת העומר? הדיין הרב אבישי טהרני שליט\"א",
     "url": "https://www.youtube.com/watch?v=zW1aEmiW_M8",
+    "category": "חגים",
+    "type": "video",
+    "upload_date": "20200504",
+    "subcategory": "ספירת העומר / ל\"ג בעומר"
+  },
+  {
+    "title": "הרהור בספירת העומר - הדיין הרב אבישי טהרני שליט\"א",
+    "url": "https://www.youtube.com/watch?v=LeBuayXlwhU",
     "category": "חגים",
     "type": "video",
     "upload_date": "20200504",
