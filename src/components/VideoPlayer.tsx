@@ -207,6 +207,8 @@ export default function VideoPlayer({ url, title, onClose }: VideoPlayerProps) {
   const [current, setCurrent] = useState(0);
   const [duration, setDuration] = useState(0);
   const [fullscreen, setFullscreen] = useState(false);
+  // True until playback actually starts, and again while it stalls to buffer.
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     function onFullscreenChange() {
@@ -260,6 +262,8 @@ export default function VideoPlayer({ url, title, onClose }: VideoPlayerProps) {
           },
           onStateChange: (e) => {
             setPlaying(e.data === YT.PlayerState.PLAYING);
+            // 3 = BUFFERING
+            setLoading(e.data === 3);
             setDuration(e.target.getDuration());
           },
         },
@@ -294,12 +298,19 @@ export default function VideoPlayer({ url, title, onClose }: VideoPlayerProps) {
     const onTime = () => {
       if (!seekingRef.current) setCurrent(video.currentTime);
     };
+    const onWaiting = () => setLoading(true);
+    const onReady = () => setLoading(false);
+    setLoading(true);
     video.addEventListener("loadedmetadata", onDuration);
     video.addEventListener("durationchange", onDuration);
     video.addEventListener("play", onPlayState);
     video.addEventListener("pause", onPlayState);
     video.addEventListener("ended", onPlayState);
     video.addEventListener("timeupdate", onTime);
+    video.addEventListener("waiting", onWaiting);
+    video.addEventListener("playing", onReady);
+    video.addEventListener("canplay", onReady);
+    video.addEventListener("error", onReady);
     player.playVideo();
 
     return () => {
@@ -309,6 +320,10 @@ export default function VideoPlayer({ url, title, onClose }: VideoPlayerProps) {
       video.removeEventListener("pause", onPlayState);
       video.removeEventListener("ended", onPlayState);
       video.removeEventListener("timeupdate", onTime);
+      video.removeEventListener("waiting", onWaiting);
+      video.removeEventListener("playing", onReady);
+      video.removeEventListener("canplay", onReady);
+      video.removeEventListener("error", onReady);
       player.destroy();
       playerRef.current = null;
     };
@@ -437,6 +452,15 @@ export default function VideoPlayer({ url, title, onClose }: VideoPlayerProps) {
             <p className="flex h-full items-center justify-center p-6 text-center text-ink-dim">
               לא ניתן לטעון את הסרטון
             </p>
+          )}
+          {url && loading && (
+            <div
+              className="pointer-events-none absolute inset-0 flex items-center justify-center"
+              role="status"
+              aria-label="טוען סרטון"
+            >
+              <div className="h-12 w-12 animate-spin rounded-full border-4 border-white/25 border-t-white" />
+            </div>
           )}
         </div>
 
