@@ -1280,7 +1280,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220330",
-    "subcategory": "פסח"
+    "subcategory": "פסח",
+    "embeddable": false
   },
   {
     "title": "הלכות הגעלת כלים, ומדוע לא מברכים? (פסח - 1) ¤ הדיין הרב אבישי טהרני ¤ י\"ח אדר ב' תשפ\"ב (21.3.22)",
@@ -1288,7 +1289,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220329",
-    "subcategory": "פסח"
+    "subcategory": "פסח",
+    "embeddable": false
   },
   {
     "title": "דיני הגעלת סוגי כלים שונים (פסח - 2) ¤ הדיין הרב אבישי טהרני ¤ כ' אדר ב' תשפ\"ב (23.3.22)",
@@ -1296,7 +1298,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220329",
-    "subcategory": "פסח"
+    "subcategory": "פסח",
+    "embeddable": false
   },
   {
     "title": "מעלת יום הפורים ומשתה השמחה (הלכות פורים - 9) ¤ הדיין הרב אבישי טהרני ¤ י\"ג אדר ב' תשפ\"ב (16.3.22)",
@@ -1304,7 +1307,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220316",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "מתנות לאביונים-מי נחשב אביון? (הלכות פורים - 8) ¤ הדיין הרב אבישי טהרני ¤ י\"א אדר ב' תשפ\"ב (14.3.22)",
@@ -1312,7 +1316,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220314",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "המשך דיני משלוח מנות (הלכות פורים - 7)  ¤ הדיין הרב אבישי טהרני ¤ ד' אדר ב' תשפ\"ב (7.3.22)",
@@ -1320,7 +1325,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220307",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "משלוח מנות - נפק\"מ להלכה בין טעמי המצווה (הלכות פורים - 6) הדיין הרב אבישי טהרני ¤ כ\"ט אדר א' תשפ\"ב",
@@ -1328,7 +1334,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220304",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "דיני משלוח מנות והיסטוריה שלפני המגילה (הלכות פורים - 5) ¤ הדיין הרב אבישי טהרני ¤ כ\"ח אדר א' תשפ\"ב",
@@ -1336,7 +1343,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220301",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "זכר למחצית השקל-חובה או מנהג? (הלכות פורים - 4) ¤ הדיין הרב אבישי טהרני ¤ כ\"ב אדר א' תשפ\"ב (23.2.22)",
@@ -1344,7 +1352,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220223",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "חיוב ומעלת קריאת מגילה ונצחיות עמ\"י (הלכות פורים - 3) ¤ הדיין הרב אבישי טהרני ¤ כ' אדר א' תשפ\"ב",
@@ -1352,7 +1361,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220222",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "טעות בקריאת המגילה - ומעשה ברבי יוסף משאש ( פורים - 2) ¤ הדיין הרב אבישי טהרני ¤ ט\"ו אדר א' תשפ\"ב",
@@ -1360,7 +1370,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220217",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "דיני גלילת המגילה (הלכות פורים - 1) ¤ הדיין אבישי טהרני ¤ י\"ג אדר א' תשפ\"ב (14.2.22)",
@@ -1368,7 +1379,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20220215",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "דיני אוהל ארעי בשבת (ס' שט\"ו)  ¤ הדיין הרב אבישי טהרני ¤ ח' אדר א' תשפ\"ב (8.2.22)",
@@ -1376,7 +1388,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20220210",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "דיני אוהל בשבת - מה נחשב ארעי? קבע? (סימן שט\"ו) ¤ הדיין הרב אבישי טהרני ¤ כ\"ב שבט תשפ\"ב (24.1.22)",
@@ -1384,7 +1397,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20220124",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "מטריה בשבת ודיני אהל ¤ הדיין הרב אבישי טהרני ¤ י\"ז שבט תשפ\"ב (19.1.22)",
@@ -1392,7 +1406,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20220120",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "המשך הלכות תפלת מנחה ¤ הדיין הרב אבישי טהרני שליט\"א ¤ ג' שבט תשפ\"ב (5.1.22)",
@@ -1400,7 +1415,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20220105",
-    "subcategory": "הלכות תפילה (או\"ח פט-קלב)"
+    "subcategory": "הלכות תפילה (או\"ח פט-קלב)",
+    "embeddable": false
   },
   {
     "title": "הנחת תפילין במנחה, וחשיבות ביומו תתן שכרו ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ה טבת תשפ\"ב (29.12.21)",
@@ -1408,7 +1424,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20211229",
-    "subcategory": "הלכות תפילין (או\"ח כה-מד)"
+    "subcategory": "הלכות תפילין (או\"ח כה-מד)",
+    "embeddable": false
   },
   {
     "title": "דיני תפלת מנחה, מעלתה, חשיבותה והזהירות בה ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ג טבת תשפ\"ב (27.12.21)",
@@ -1416,7 +1433,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20211227",
-    "subcategory": "הלכות תפילה (או\"ח פט-קלב)"
+    "subcategory": "הלכות תפילה (או\"ח פט-קלב)",
+    "embeddable": false
   },
   {
     "title": "מתי מברכים על ברקים ורעמים? ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"ח טבת תשפ\"ב (22.12.21)",
@@ -1424,7 +1442,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20211222",
-    "subcategory": "הלכות ברכות - שונות"
+    "subcategory": "הלכות ברכות - שונות",
+    "embeddable": false
   },
   {
     "title": "הלכות ברכות בפירות שביעית וחובת ההודאה לה'  ¤ הדיין הרב אבישי טהרני שליט\"א ¤ ט' טבת תשפ\"ב (13.12.21)",
@@ -1432,7 +1451,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211213",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "המשך דיני קדושת פירות שביעית ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ה כסלו תשפ\"ב (29.11.21)",
@@ -1440,7 +1460,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211130",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "המשך דיני קדושת פירות שביעית ושבחי הרב ערוך השלחן ¤ הדיין הרב אבישי טהרני ¤ כ' כסלו תשפ\"ב (24.11.21)",
@@ -1448,7 +1469,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211124",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "טומאה וטהרה בפירות שביעית ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"ח כסלו תשפ\"ב (22.11.21)",
@@ -1456,7 +1478,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211122",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "קציצת אילנות בגדר חיה בשביעית ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"א כסלו תשפ\"ב (15.11.21)",
@@ -1464,7 +1487,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211115",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "הדלקת נרות חנוכה בשמן שיש בו קדושת שביעית ¤ הדיין הרב אבישי טהרני שליט\"א ¤ ד' כסלו תשפ\"ב (8.11.21)",
@@ -1472,7 +1496,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211108",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "המשך דיני קדושת פירות שביעית ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ח מרחשוון תשפ\"ב (3.11.21)",
@@ -1480,7 +1505,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20211103",
-    "subcategory": "הלכות שביעית, שמיטה ותרומות ומעשרות"
+    "subcategory": "הלכות שביעית, שמיטה ותרומות ומעשרות",
+    "embeddable": false
   },
   {
     "title": "דיני קדושת פירות שביעית ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ו מרחשוון תשפ\"ב (1.11.21)",
@@ -1488,7 +1514,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211101",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "המשך הלכות שמיטה וספיחין ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"א מרחשוון תשפ\"ב (27.10.21)",
@@ -1496,7 +1523,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211028",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "הלכות ספיחין - הלכה למעשה ¤ הדיין הרב אבישי טהרני ¤ י\"ד מרחשוון תשפ\"ב",
@@ -1504,7 +1532,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211020",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "היתר מכירה - הלכה למעשה ¤ הדיין הרב אבישי טהרני ¤ ז' מרחשוון תשפ\"ב (13.10.21)",
@@ -1512,7 +1541,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211013",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "סדרת הלכות שנת השמיטה תשפ\"ב (10) ¤ הדיין הרב אבישי טהרני ¤ ל' תשרי תשפ\"ב (6.10.21)",
@@ -1520,7 +1550,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20211006",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "זֶה אֵלִי וְאַנְוֵהוּ - ארבעת המינים ¤ הדיין הרב אבישי טהרני ¤ ט\"ז תשרי תשפ\"ב (22.9.21)",
@@ -1528,7 +1559,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210922",
-    "subcategory": "סוכות"
+    "subcategory": "סוכות",
+    "embeddable": false
   },
   {
     "title": "בַּסֻּכֹּ֥ת תֵּשְׁב֖וּ שִׁבְעַ֣ת יָמִ֑ים ¤ הדיין הרב אבישי טהרני ¤ ז' תשרי תשפ\"א (13.9.21)",
@@ -1536,7 +1568,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210913",
-    "subcategory": "מועדים - כללי"
+    "subcategory": "מועדים - כללי",
+    "embeddable": false
   },
   {
     "title": "האם מותר לאכול בין שחרית למוסף בראש השנה? ¤ הדיין הרב אבישי טהרני ¤ כ\"ב אלול תשפ\"א (30.8.21)",
@@ -1544,7 +1577,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210830",
-    "subcategory": "ראש השנה"
+    "subcategory": "ראש השנה",
+    "embeddable": false
   },
   {
     "title": "יוֹם תְּרוּעָה יִהְיֶה לָכֶם - הלכות שופר ¤ הדיין הרב אבישי טהרני ¤ י\"ד אלול תשפ\"א (22.8.21)",
@@ -1552,7 +1586,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210823",
-    "subcategory": "ראש השנה"
+    "subcategory": "ראש השנה",
+    "embeddable": false
   },
   {
     "title": "סדרת הלכות והכנה לקראת שנת השמיטה תשפ\"ב (9) ¤ הדיין הרב אבישי טהרני ¤  א' אלול תשפ\"א (9.8.21)",
@@ -1560,7 +1595,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20210810",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "סדרת הלכות והכנה לקראת שנת השמיטה תשפ\"ב (8) ¤ הדיין אבישי טהרני ¤ י\"ט אב תשפ\"א (28.7.21)",
@@ -1568,7 +1604,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20210728",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "סדרת הלכות והכנה לקראת שנת השמיטה תשפ\"ב (7) ¤ הדיין הרב אבישי טהרני ¤ כ\"ה תמוז תשפ\"א (5.7.21)",
@@ -1576,7 +1613,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20210705",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "סדרת הלכות והכנה לקראת שנת השמיטה תשפ\"ב (6) ¤ הדיין הרב אבישי טהרני ¤ כ' תמוז תשפ\"א (30.6.21)",
@@ -1584,7 +1622,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20210630",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "סדרת הלכות והכנה לקראת שנת השמיטה תשפ\"ב (5) ¤ הדיין אבישי טהרני ¤ י''ח תמוז תשפ\"א (28.6.21)",
@@ -1592,7 +1631,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20210628",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "סדרת הלכות והכנה לקראת שנת השמיטה תשפ\"ב (4) ¤ הדיין אבישי טהרני ¤ י''ג תמוז תשפ\"א (23.6.21)",
@@ -1600,7 +1640,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20210623",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "אדם שקיבל עליו תוספת שביעית מהו לצוות לאנשים לעבוד ¤ הדיין הרב אבישי טהרני ¤ י''א תמוז תשפ\"א",
@@ -1608,7 +1649,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20210621",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "סדרת הלכות והכנה לקראת שנת השמיטה תשפ\"ב (2) ¤ הדיין אבישי טהרני ¤ ו' תמוז תשפ\"א (16.6.21)",
@@ -1616,7 +1658,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20210616",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "סדרת הלכות והכנה לקראת שנת השמיטה תשפ\"ב (1) ¤ הדיין אבישי טהרני ¤ ט\"ו תמוז תשפ\"א (14.6.21)",
@@ -1624,7 +1667,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20210614",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "חיוב ומעלת תפילת נשים בכל יום והמשך הלכות הדלקת הנר ¤ הדיין הרב אבישי טהרני ¤ כ\"ט סיוון תשפ\"א",
@@ -1632,7 +1676,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20210609",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "מתי אדם מקבל שבת - בהדלקת הנר? בתפילה? (ס' רס\"ג י') ¤ הדיין אבישי טהרני ¤ כ\"ז סיוון תשפ\"א (7.6.21)",
@@ -1640,7 +1685,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20210608",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "המדליק נרות שבת ויוצא מביתו כיצד ינהג? ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ' סיון תשפ\"א (31.5.21)",
@@ -1648,7 +1694,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20210531",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "הלכות הדלקת הנר (ס' רס\"ג ח') ¤ הדיין הרב אבישי טהרני ¤ ט\"ו סיוון תשפ\"א",
@@ -1656,7 +1703,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20210526",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "המתארח בשבת - חייב בהדלקת הנר? (ס' רס\"ג ז') ¤ הדיין אבישי טהרני שליט\"א ¤ י\"ג סיוון תשפ\"א (24.5.21)",
@@ -1664,7 +1712,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20210524",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "זהירות מכעס בערב שבת וענייני הדלקת הנר (ס' רס\"ג ס' ו') ¤ הדיין אבישי טהרני שליט\"א ¤ ח' סיוון תשפ\"א",
@@ -1672,7 +1721,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20210519",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "למה רגילים לאכול חלב בחג השבועות? ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ח אייר תשפ\"א (10.5.21)",
@@ -1680,7 +1730,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210510",
-    "subcategory": "שבועות"
+    "subcategory": "שבועות",
+    "embeddable": false
   },
   {
     "title": "ל\"ג לעומר שיוצא בערב שבת – האם מותר בתספורת? ¤ הדיין הרב אבישי טהרני ¤ י\"ד אייר תשפ\"א (26.4.21)",
@@ -1688,7 +1739,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210426",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "חזן מפורסם שלא בירך על ספירת העומר - כיצד ינהג? ¤ הדיין הרב אבישי טהרני  ז' אייר תשפ\"א (19.4.21) ¤",
@@ -1696,7 +1748,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210419",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "ממה נפטרו תלמידי רבי עקיבא? חובת הכבוד בין איש לרעהו ¤הדיין הרב אבישי טהרני ¤ל' ניסן תשפ\"א (12.4.21)",
@@ -1704,7 +1757,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210412",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "ספירת העומר - דאורייתא או דרבנן? ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ג ניסן תשפ\"א (5.4.21)",
@@ -1712,7 +1766,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210405",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "מעלת זיכוי הרבים וענייני ספירת העומר ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"ח ניסן תשפ\"א (30.3.21)",
@@ -1720,7 +1775,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210331",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "יין המשובח ל-4 כוסות? כיצד לחשב כזית? הלכות ליל הסדר ועוד ¤ הדיין הרב אבישי טהרני ¤ ט' ניסן תשפ\"א",
@@ -1728,7 +1784,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210322",
-    "subcategory": "פסח"
+    "subcategory": "פסח",
+    "embeddable": false
   },
   {
     "title": "הלכות פסח - הגעלת כלים (4) ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ו אדר תשפ\"א (10.3.21)",
@@ -1736,7 +1793,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210310",
-    "subcategory": "פסח"
+    "subcategory": "פסח",
+    "embeddable": false
   },
   {
     "title": "הלכות פסח - הגעלת כלים (3) ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ד אדר תשפ\"א (8.3.21)",
@@ -1744,7 +1802,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210308",
-    "subcategory": "פסח"
+    "subcategory": "פסח",
+    "embeddable": false
   },
   {
     "title": "הלכות פסח - הגעלת כלים (2) ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"ט אדר תשפ\"א (3.3.21)",
@@ -1752,7 +1811,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210303",
-    "subcategory": "פסח"
+    "subcategory": "פסח",
+    "embeddable": false
   },
   {
     "title": "הלכות פסח - הגעלת כלים (1) ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"ז אדר תשפ\"א (1.3.21)",
@@ -1760,7 +1820,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210301",
-    "subcategory": "פסח"
+    "subcategory": "פסח",
+    "embeddable": false
   },
   {
     "title": "הלכות מצוות מתנות לאביונים ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"ב אדר תשפ\"א (24.2.21)",
@@ -1768,7 +1829,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210224",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "הלכות וטעמי מצוות משלוח מנות ופורים משולש ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י' אדר תשפ\"א (22.2.21)",
@@ -1776,7 +1838,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20210222",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "מקום הנחת נר חנוכה, וכיצד ידליק בערב שבת? ¤ הדיין הרב אבישי טהרני שליט\"א ¤ (כ\"ד כסלו - 10.12.20)",
@@ -1784,7 +1847,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20201210",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "האם מותר לטוס לדובאי? (מתוך שיעורו היומי של הדיין הרב אבישי טהרני שליט\"א)",
@@ -1792,7 +1856,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20201210",
-    "subcategory": "מוסר והשקפה"
+    "subcategory": "מוסר והשקפה",
+    "embeddable": false
   },
   {
     "title": "סגולות כוונות וסדר הדלקת נרות חנוכה ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ג כסלו תשפ\"א - 09.12.20",
@@ -1800,7 +1865,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20201209",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "זמן ערבית והדלקת הנר בחנוכה וחשיבות ההודאה לה' הדיין הרב אבישי טהרני שליט\"א ¤ כ\"א כסלו תשפ\"א 7.12.20",
@@ -1808,7 +1874,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20201207",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "מהדרין בנר חנוכה ולחברו אין אפילו עיקר חיוב-מה קודם? הדיין הרב אבישי טהרני שליט\"א¤ י\"ז כסלו(3.12.20)",
@@ -1816,7 +1883,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20201203",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "כמה נרות מדליקים בחנוכה הדיין הרב אבישי טהרני שליט\"א",
@@ -1824,7 +1892,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20201129",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "למה היו זקוקים להדליק דווקא בשמן טהור בחנוכה? הדיין הרב אבישי טהרני שליט\"א ¤ ו' כסלו (22.11.20)",
@@ -1832,7 +1901,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20201122",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "במה מדליקים נרות חנוכה? ¤ הדיין הרב אבישי טהרני שליט\"א   ג' כסלו (19.11.20)  ¤ HD",
@@ -1840,7 +1910,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20201119",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "נוסח הברכה בהדלקת הנרות (סימן רס\"ג ס' ה') הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ט חשוון (16.11.20)",
@@ -1848,7 +1919,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20201116",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "נר שבת או יין לקידוש - מה קודם? (סימן רס\"ג ס' ג') הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ה חשוון(12.11.20)",
@@ -1856,7 +1928,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20201112",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "מי החייבים בהדלקת נר שבת? (סימן רס\"ג ס' ב') הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ב חשוון (09.11.20)",
@@ -1864,7 +1937,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20201109",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "הדלקת נרות ושלום בית ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"ז חשוון תשפ\"א (4.11.20)",
@@ -1872,7 +1946,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20201105",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "הלכות וסגולות הדלקת נרות שבת (סימן רס\"ג ס' א') הדיין הרב אבישי טהרני שליט\"א ¤ י\"ח חשוון (5.11.20)",
@@ -1880,7 +1955,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20201105",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "הכנות לשבת וסידור השולחן ¤ הדיין הרב אבישי טהרני שליט\"א ¤ ג' חשוון תשפ\"א",
@@ -1888,7 +1964,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20201021",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "כיצד לבחור אתרוג? הלכה למעשה - הדיין הרב אבישי טהרני  שליט\"א - ו' תשרי (24.09.20)",
@@ -1896,7 +1973,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200924",
-    "subcategory": "סוכות"
+    "subcategory": "סוכות",
+    "embeddable": false
   },
   {
     "title": "כיצד לבחור לולב? הדיין הרב אבישי טהרני שליט\"א ¤ ה' תשרי (23.09.20)",
@@ -1904,7 +1982,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200923",
-    "subcategory": "סוכות"
+    "subcategory": "סוכות",
+    "embeddable": false
   },
   {
     "title": "הלכות עשרת ימי תשובה - הדיין הרב אבישי טהרני שליט\"א ¤ ג' תשרי (21.09.20)",
@@ -1912,7 +1991,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200921",
-    "subcategory": "ימים נוראים / סליחות"
+    "subcategory": "ימים נוראים / סליחות",
+    "embeddable": false
   },
   {
     "title": "עשרת ימי תשובה ¤ הדיין הרב אבישי טהרני שליט\"א",
@@ -1920,7 +2000,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200921",
-    "subcategory": "ימים נוראים / סליחות"
+    "subcategory": "ימים נוראים / סליחות",
+    "embeddable": false
   },
   {
     "title": "כיצד זוכים לפרנסה בשפע בראש השנה? סימני ראש השנה ועוד ¤ הדיין הרב אבישי טהרני שליט\"א, כ\"ז אלול",
@@ -1928,7 +2009,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200916",
-    "subcategory": "ראש השנה"
+    "subcategory": "ראש השנה",
+    "embeddable": false
   },
   {
     "title": "איך תוקעים בשופר? הדרכה מעשית מהדיין הרב אבישי טהרני שליט\"א",
@@ -1936,7 +2018,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200913",
-    "subcategory": "ראש השנה"
+    "subcategory": "ראש השנה",
+    "embeddable": false
   },
   {
     "title": "דיני אכילה ושתיה בין שחרית למוסף בשבת ובראש השנה ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"ט אלול (09.09.20",
@@ -1944,7 +2027,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200909",
-    "subcategory": "ראש השנה"
+    "subcategory": "ראש השנה",
+    "embeddable": false
   },
   {
     "title": "הלכות שופר - מניין הקולות ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"ז אלול (06.09.20)",
@@ -1952,7 +2036,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200907",
-    "subcategory": "ראש השנה"
+    "subcategory": "ראש השנה",
+    "embeddable": false
   },
   {
     "title": "הלכות שופר - שיעור התקיעה התרועה והשברים ¤ הדיין הרב אבישי טהרני שליט\"א ¤ י\"ח אלול (07.09.20)",
@@ -1960,7 +2045,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200907",
-    "subcategory": "ראש השנה"
+    "subcategory": "ראש השנה",
+    "embeddable": false
   },
   {
     "title": "אדם החולה בקורונה או נמצא בבידוד - כיצד יצא ידי חובת שופר בראש השנה? הדיין הרב אבישי טהרני שליט\"א",
@@ -1968,7 +2054,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200901",
-    "subcategory": "ראש השנה"
+    "subcategory": "ראש השנה",
+    "embeddable": false
   },
   {
     "title": "הלכות שופר - אילו קולות כשרים? הדיין הרב אבישי טהרני שליט\"א ¤ י\"א אלול- 31.08.20",
@@ -1976,7 +2063,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200831",
-    "subcategory": "ראש השנה"
+    "subcategory": "ראש השנה",
+    "embeddable": false
   },
   {
     "title": "הלכות שופר - מקור המצוה ומאילו חיות מותר לעשותו? הדיין הרב אבישי טהרני שליט\"א ¤ ז' אלול (27.08.20)",
@@ -1984,7 +2072,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200827",
-    "subcategory": "ראש השנה"
+    "subcategory": "ראש השנה",
+    "embeddable": false
   },
   {
     "title": "תסמיני קורונה בצום האם יתענה? ועוד מהלכות הצום  ¤ הדיין הרב אבישי טהרני שליט\"א",
@@ -1992,7 +2081,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200729",
-    "subcategory": "בין המצרים ותשעה באב"
+    "subcategory": "בין המצרים ותשעה באב",
+    "embeddable": false
   },
   {
     "title": "נטילת הציפורניים ורחיצה בשבוע שחל בו ט' באב - הדיין הרב אבישי טהרני שליט\"א ¤ ו' אב (27.07.20)",
@@ -2000,7 +2090,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200727",
-    "subcategory": "בין המצרים ותשעה באב"
+    "subcategory": "בין המצרים ותשעה באב",
+    "embeddable": false
   },
   {
     "title": "דיני תספורת וכיבוס הבגדים בשבוע שחל בו ט' באב - הדיין הרב אבישי טהרני שליט\"א ¤ ה' אב (26.07.20)",
@@ -2008,7 +2099,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200726",
-    "subcategory": "בין המצרים ותשעה באב"
+    "subcategory": "בין המצרים ותשעה באב",
+    "embeddable": false
   },
   {
     "title": "משא ומתן של שמחה בחודש אב - הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ח תמוז (20.07.20)",
@@ -2016,7 +2108,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200720",
-    "subcategory": "בין המצרים ותשעה באב"
+    "subcategory": "בין המצרים ותשעה באב",
+    "embeddable": false
   },
   {
     "title": "משנכנס אב ממעטין בשמחה ומזלו של חודש אב - הדיין הרב אבישי טהרני שליט\"א  ¤ כ\"ז תמוז (19.07.20)",
@@ -2024,7 +2117,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200719",
-    "subcategory": "בין המצרים ותשעה באב"
+    "subcategory": "בין המצרים ותשעה באב",
+    "embeddable": false
   },
   {
     "title": "ברכת שהחיינו בימי בין המצרים - הדיין הרב אבישי טהרני שליט\"א  ¤ כ\"ד תמוז (16.07.20)",
@@ -2032,7 +2126,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200716",
-    "subcategory": "בין המצרים ותשעה באב"
+    "subcategory": "בין המצרים ותשעה באב",
+    "embeddable": false
   },
   {
     "title": "חשיבות אמירת תיקון חצות  - הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ג תמוז (15.07.20)",
@@ -2040,7 +2135,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200715",
-    "subcategory": "מועדים - כללי"
+    "subcategory": "מועדים - כללי",
+    "embeddable": false
   },
   {
     "title": "דיני  בין המצרים - הדיין הרב אבישי טהרני שליט\"א - כ' תמוז (12.07.20)",
@@ -2048,7 +2144,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200712",
-    "subcategory": "בין המצרים ותשעה באב"
+    "subcategory": "בין המצרים ותשעה באב",
+    "embeddable": false
   },
   {
     "title": "טעה ואכל בתענית - כיצד ינהג? הדיין הרב אבישי טהרני שליט\"א ¤ י\"ז תמוז (09.07.20)",
@@ -2056,7 +2153,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200709",
-    "subcategory": "מועדים - כללי"
+    "subcategory": "מועדים - כללי",
+    "embeddable": false
   },
   {
     "title": "צום י\"ז בתמוז - על מי חובה לצום ומאיזה גיל? ¤ הדיין הרב אבישי טהרני שליט\"א ¤ ט\"ז תמוז (08.07.20)",
@@ -2064,7 +2162,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200708",
-    "subcategory": "בין המצרים ותשעה באב"
+    "subcategory": "בין המצרים ותשעה באב",
+    "embeddable": false
   },
   {
     "title": "צום י\"ז בתמוז - חמישה דברים אירעו את אבותינו - הדיין הרב אבישי טהרני שליט\"א ¤ י\"ג תמוז תש\"פ (5.7.20)",
@@ -2072,7 +2171,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200705",
-    "subcategory": "בין המצרים ותשעה באב"
+    "subcategory": "בין המצרים ותשעה באב",
+    "embeddable": false
   },
   {
     "title": "אמירה לגוי בבין השמשות ודיני שמיטה - הדיין הרב אבישי טהרני שליט\"א ¤ ט' תמוז (01.07.20)",
@@ -2080,7 +2180,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20200701",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "עירובי תחומין וחשיבות ההודאה לה' (סימן רס\"א א') - הדיין הרב אבישי טהרני שליט\"א ¤ ז' תמוז (29.06.20)",
@@ -2088,7 +2189,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20200629",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "הדלקת הנר והחשמל בבין השמשות (סימן רס\"א ס' א') - הדיין הרב אבישי טהרני שליט\"א ¤ ו' תמוז (28.06.20)",
@@ -2096,7 +2198,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20200628",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "הלכות מעשרות, דמאי וטבילת כלים (סימן רס\"א ס' א') - הדיין הרב אבישי טהרני שליט\"א ¤ ג' תמוז (25.06.20)",
@@ -2104,7 +2207,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20200625",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "המותר והאסור בבין השמשות (סימן ר\"ס סעיף ב') - הדיין הרב אבישי טהרני שליט\"א ¤ ב' תמוז (24.06.20)",
@@ -2112,7 +2216,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20200624",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "סגולת ומעלת קריאת שיר השירים לפני כניסת השבת ¤ הדיין הרב אבישי טהרני שליט\"א ¤ ל' סיון (22.06.20)",
@@ -2120,7 +2225,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20200622",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "דיני מעשרות והפרשת חלה - הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ט סיון (21.06.20)",
@@ -2128,7 +2234,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20200621",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "סדר נטילת הציפורניים - הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ו סיון (18.06.20) ¤ Live Torah Lessons ¤ HD",
@@ -2136,7 +2243,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20200618",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "חפיפת הראש וגזיזת הציפורניים לכבוד שבת - הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ג סיון (15.06.20)",
@@ -2144,7 +2252,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20200615",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "רחיצת הגוף לכבוד שבת - הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ב סיון (14.06.20)",
@@ -2152,7 +2261,8 @@
     "category": "שבת",
     "type": "video",
     "upload_date": "20200614",
-    "subcategory": null
+    "subcategory": null,
+    "embeddable": false
   },
   {
     "title": "כל מאן דעביד רחמנא לטב עביד וסוד עיבור הנשמות ¤ הדיין הרב אבישי טהרני שליט\"א  ¤ י\"ח סיון (10.6.20)",
@@ -2160,7 +2270,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20200611",
-    "subcategory": "מוסר והשקפה"
+    "subcategory": "מוסר והשקפה",
+    "embeddable": false
   },
   {
     "title": "בכל דרכיך דעהו - הדיין הרב אבישי טהרני שליט\"א ¤ י\"ט סיון (11.06.20)",
@@ -2168,7 +2279,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20200611",
-    "subcategory": "מוסר והשקפה"
+    "subcategory": "מוסר והשקפה",
+    "embeddable": false
   },
   {
     "title": "ברכה על בית המרחץ והאם מברך כשיוצא מהאמבטיה? הדיין הרב אבישי טהרני שליט\"א",
@@ -2176,7 +2288,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20200608",
-    "subcategory": "הלכות ברכות - שונות"
+    "subcategory": "הלכות ברכות - שונות",
+    "embeddable": false
   },
   {
     "title": "כיצד ניתן לזכות בילדים צדיקים ואיך למשוך ברכה בעסק? הדיין הרב אבישי טהרני שליט\"א ¤ ט\"ו סיון (7.6.20)",
@@ -2184,7 +2297,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20200607",
-    "subcategory": "הלכות ברכות - שונות"
+    "subcategory": "הלכות ברכות - שונות",
+    "embeddable": false
   },
   {
     "title": "מהי תפילת שווא וכיצד ראוי להתפלל? הדיין הרב אבישי טהרני שליט\"א ¤ י\"ב סיון (4.6.20)",
@@ -2192,7 +2306,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20200604",
-    "subcategory": "הלכות תפילה (או\"ח פט-קלב)"
+    "subcategory": "הלכות תפילה (או\"ח פט-קלב)",
+    "embeddable": false
   },
   {
     "title": "על איזו קשת מברכים? הדיין הרב אבישי טהרני שליט\"א ¤ ט' סיון (1.6.20)",
@@ -2200,7 +2315,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20200601",
-    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)"
+    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)",
+    "embeddable": false
   },
   {
     "title": "אכילת מאכלי חלב והלימוד בליל חג השבועות - הדיין הרב אבישי טהרני שליט\"א ¤ ב' סיוון (25.5.20)",
@@ -2208,7 +2324,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200525",
-    "subcategory": "שבועות"
+    "subcategory": "שבועות",
+    "embeddable": false
   },
   {
     "title": "קישוט בתי הכנסת והבתים בערב חג השבועות - הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ז אייר (21.5.20)",
@@ -2216,7 +2333,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200521",
-    "subcategory": "שבועות"
+    "subcategory": "שבועות",
+    "embeddable": false
   },
   {
     "title": "סגולת הצדקה בערב חג השבועות - הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ו אייר (20.5.20)",
@@ -2224,7 +2342,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200520",
-    "subcategory": "שבועות"
+    "subcategory": "שבועות",
+    "embeddable": false
   },
   {
     "title": "טיפול רפואי בערב חג השבועות - הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ד אייר (18.5.20)",
@@ -2232,7 +2351,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200518",
-    "subcategory": "שבועות"
+    "subcategory": "שבועות",
+    "embeddable": false
   },
   {
     "title": "האם אפשר לצאת ידי חובת ספירת העומר בכתיבה? הדיין הרב אבישי טהרני שליט\"א ו' אייר",
@@ -2240,7 +2360,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200517",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "על מה חוגגים בל\"ג לעומר? הדיין הרב אבישי טהרני שליט\"א ¤  י\"ז אייר (11.5.20)",
@@ -2248,7 +2369,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200516",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "מתי יפתחו בתי הכנסת? ובמהות חג השבועות  - הדיין הרב אבישי טהרני שליט\"א",
@@ -2256,7 +2378,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200516",
-    "subcategory": "שבועות"
+    "subcategory": "שבועות",
+    "embeddable": false
   },
   {
     "title": "האם חובה לטבול במקווה לפני החג? ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ' אייר (14.5.20)",
@@ -2264,7 +2387,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200514",
-    "subcategory": "מועדים - כללי"
+    "subcategory": "מועדים - כללי",
+    "embeddable": false
   },
   {
     "title": "שהחינו בספירת העומר - הדיין הרב אבישי טהרני שליט\"א",
@@ -2272,7 +2396,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200510",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "הרהור בספירת העומר - הדיין הרב אבישי טהרני שליט\"א",
@@ -2280,7 +2405,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200504",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "האם לומר מצות עשה על ספירת העומר? הדיין הרב אבישי טהרני שליט\"א",
@@ -2288,7 +2414,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200504",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "למה מתפללים שיבנה בית המקדש בספירת העומר? הדיין הרב אבישי טהרני שליט\"א",
@@ -2296,7 +2423,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200504",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "הדיין הרב אבישי טהרני שליט\"א שידור חי בית המדרש \"תורת דוד\"",
@@ -2304,7 +2432,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20200427",
-    "subcategory": "כללי - שונות"
+    "subcategory": "כללי - שונות",
+    "embeddable": false
   },
   {
     "title": "ספירת העומר בימי הקורונה - הדיין הרב אבישי טהרני שליט\"א",
@@ -2312,7 +2441,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200427",
-    "subcategory": "ספירת העומר / ל\"ג בעומר"
+    "subcategory": "ספירת העומר / ל\"ג בעומר",
+    "embeddable": false
   },
   {
     "title": "זכר למחצית השקל - הדיין הרב אבישי טהרני שליט\"א",
@@ -2320,7 +2450,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200218",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "למה צריך מחצית השקל?  - הדיין הרב אבישי טהרני שליט\"א",
@@ -2328,7 +2459,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200216",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "האם חרש יכול לעלות חזן בקריאת מגילה? הדיין הרב אבישי טהרני שליט\"א",
@@ -2336,7 +2468,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200214",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "מה קורה בשיח חרשים אילמים? הדיין הרב אבישי טהרני שליט\"א",
@@ -2344,7 +2477,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20200212",
-    "subcategory": "מוסר והשקפה"
+    "subcategory": "מוסר והשקפה",
+    "embeddable": false
   },
   {
     "title": "האם אשה יכולה לקרוא את המגילה?  הדיין הרב אבישי טהרני שליט\"א",
@@ -2352,7 +2486,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200212",
-    "subcategory": "פורים"
+    "subcategory": "פורים",
+    "embeddable": false
   },
   {
     "title": "סגולות נפלאות ונדירות לט\"ו בשבט - הדיין  הרב אבישי טהרני שליט\"א",
@@ -2360,7 +2495,8 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20200210",
-    "subcategory": "ט\"ו בשבט"
+    "subcategory": "ט\"ו בשבט",
+    "embeddable": false
   },
   {
     "title": "מה מברכים על הרים?  הדיין הרב אבישי טהרני שליט\"א",
@@ -2368,7 +2504,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20200205",
-    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)"
+    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)",
+    "embeddable": false
   },
   {
     "title": "מה מברכים בסופה?  הדיין הרב אבישי טהרני שליט\"א",
@@ -2376,7 +2513,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20200204",
-    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)"
+    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)",
+    "embeddable": false
   },
   {
     "title": "ברכה על בריות נאות ומי  צריך לפחד מעין רעה ? הדיין הרב אבישי טהרני שליט\"א",
@@ -2384,7 +2522,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20200123",
-    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)"
+    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)",
+    "embeddable": false
   },
   {
     "title": "שימוש פרטי בשטח משותף - הדיין הרב אבישי טהרני שליט\"א",
@@ -2392,7 +2531,8 @@
     "category": "כללי",
     "type": "video",
     "upload_date": "20191015",
-    "subcategory": "שאלות הלכתיות שונות"
+    "subcategory": "שאלות הלכתיות שונות",
+    "embeddable": false
   },
   {
     "title": "האם יברך על שרידי עבודה זרה שבארץ ישראל?  הרב אבישי טהרני שליט\"א - בית המדרש תורת דוד - שידור חי HD",
@@ -2400,7 +2540,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20190714",
-    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)"
+    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)",
+    "embeddable": false
   },
   {
     "title": "האם לברך על עבודה זרה שרואה במוזיאון? הרב אבישי טהרני שליט\"א - בית המדרש תורת דוד - שידור חי HD",
@@ -2408,7 +2549,8 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20190711",
-    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)"
+    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)",
+    "embeddable": false
   },
   {
     "title": "מה מברכים בראיית בית עבודה זרה? הרב אבישי טהרני שליט\"א - בית המדרש תורת דוד - שידור חי HD",
@@ -2416,6 +2558,7 @@
     "category": "הלכה",
     "type": "video",
     "upload_date": "20190710",
-    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)"
+    "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)",
+    "embeddable": false
   }
 ]

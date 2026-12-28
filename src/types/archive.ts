@@ -15,6 +15,9 @@ export interface ArchiveItem {
   thumbnail?: string | null;
   /** A YouTube Short - a vertical (9:16) clip */
   short?: boolean;
+  /** false when YouTube forbids playing the video on other sites - it opens
+   * on YouTube instead */
+  embeddable?: boolean;
   pages?: number | null;
   format?: string;
   author?: string | null;

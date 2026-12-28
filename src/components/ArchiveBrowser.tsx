@@ -265,7 +265,19 @@ export function Row({
           </div>
         )}
 
-        {item.type === "video" && !external && (
+        {item.type === "video" && !external && item.embeddable === false && (
+          <a
+            href={item.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block text-[14.5px] leading-snug text-ink hover:text-accent hover:underline"
+          >
+            {titleNode}
+            <span className="whitespace-nowrap text-xs text-ink-dim"> · לצפייה ביוטיוב ↗</span>
+          </a>
+        )}
+
+        {item.type === "video" && !external && item.embeddable !== false && (
           <button
             type="button"
             onClick={() => onOpenVideo?.(item)}
