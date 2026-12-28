@@ -7,6 +7,8 @@ import { youtubeVideoId } from "@/lib/youtube";
 interface VideoPlayerProps {
   url: string;
   title: string;
+  /** Vertical (9:16) video, e.g. a YouTube Short */
+  portrait?: boolean;
   onClose: () => void;
 }
 
@@ -193,7 +195,7 @@ function FullscreenExitIcon() {
 // mute/volume/fullscreen in the footer below it. Non-YouTube URLs (video
 // files served from Google Drive) play in a native <video>
 // driven by the same controls.
-export default function VideoPlayer({ url, title, onClose }: VideoPlayerProps) {
+export default function VideoPlayer({ url, title, portrait = false, onClose }: VideoPlayerProps) {
   const videoId = youtubeVideoId(url);
   const containerRef = useRef<HTMLDivElement>(null);
   const html5VideoRef = useRef<HTMLVideoElement>(null);
@@ -383,7 +385,9 @@ export default function VideoPlayer({ url, title, onClose }: VideoPlayerProps) {
     >
       <div
         ref={videoAreaRef}
-        className="w-full max-w-3xl overflow-hidden rounded-2xl bg-surface shadow-[var(--shadow-md)]"
+        className={`w-full overflow-hidden rounded-2xl bg-surface shadow-[var(--shadow-md)] ${
+          portrait ? "max-w-sm" : "max-w-3xl"
+        }`}
         onClick={(e) => e.stopPropagation()}
       >
         {/* Hidden in full screen so only the video (and the footer controls) show. */}
@@ -432,7 +436,15 @@ export default function VideoPlayer({ url, title, onClose }: VideoPlayerProps) {
           </div>
         )}
 
-        <div className="relative aspect-video w-full bg-black">
+        <div
+          className={`relative w-full bg-black ${
+            portrait
+              ? fullscreen
+                ? "h-[calc(100dvh-3rem)]"
+                : "h-[min(calc(100dvh-11rem),42rem)]"
+              : "aspect-video"
+          }`}
+        >
           {videoId ? (
             <>
               <div ref={containerRef} className="absolute inset-0 h-full w-full" />

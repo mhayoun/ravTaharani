@@ -687,6 +687,7 @@ export default function ArchiveBrowser({ items }: { items: ArchiveItem[] }) {
         <VideoPlayer
           url={videoPlayer.url}
           title={videoPlayer.title}
+          portrait={videoPlayer.short}
           onClose={() => setVideoPlayer(null)}
         />
       )}

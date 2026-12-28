@@ -1,10 +1,45 @@
 [
   {
+    "title": "האם ילד קטן שמברך על חנוכיה זהוי ברכה לבטלה",
+    "url": "https://www.youtube.com/watch?v=7Gzp-dgXpfk",
+    "category": "חגים",
+    "type": "video",
+    "short": true,
+    "upload_date": "20261228",
+    "subcategory": "חנוכה"
+  },
+  {
+    "title": "למה כדאי לתת לאשתך להדליק את נרות ההידור בחנוכה",
+    "url": "https://www.youtube.com/watch?v=CTzqleiIYvQ",
+    "category": "חגים",
+    "type": "video",
+    "short": true,
+    "upload_date": "20261228",
+    "subcategory": "חנוכה"
+  },
+  {
+    "title": "למה כל כך חשוב לשמח חולה",
+    "url": "https://www.youtube.com/watch?v=r6mDWPd3Cjs",
+    "category": "כללי",
+    "type": "video",
+    "short": true,
+    "upload_date": "20261228",
+    "subcategory": "כללי - שונות"
+  },
+  {
     "title": "מעלת אמירת \"על הניסים\" למרות שאם שכח אינו חוזר ¤ הדיין הרב אבישי טהרני ¤ כ\"ז כסלו תשפ\"ז (7.12.2026)",
     "url": "https://www.youtube.com/watch?v=K5QAjtkqfzQ",
     "category": "כללי",
     "type": "video",
     "upload_date": "20261225",
+    "subcategory": "כללי - שונות"
+  },
+  {
+    "title": "מה היה מיוחד בפך השמן שהיונים לא מצאו אותו? ¤ הדיין הרב אבישי טהרני ¤ י\"ג כסלו תשפ\"ז (23.11.2026)",
+    "url": "https://www.youtube.com/watch?v=1gLIP3vgus8",
+    "category": "כללי",
+    "type": "video",
+    "upload_date": "20261210",
     "subcategory": "כללי - שונות"
   },
   {
@@ -45,14 +80,6 @@
     "category": "חגים",
     "type": "video",
     "upload_date": "20261102",
-    "subcategory": "סוכות"
-  },
-  {
-    "title": "נטל אתרוג בימין ולולב בשמאל האם יצא ידי חובה? ¤ הדיין הרב אבישי טהרני ¤ י\"ז תשרי תשפ\"ז (28.9.2026)",
-    "url": "https://www.youtube.com/watch?v=aNubGpKOAIc",
-    "category": "חגים",
-    "type": "video",
-    "upload_date": "20261101",
     "subcategory": "סוכות"
   },
   {
@@ -1752,20 +1779,20 @@
     "subcategory": "פורים"
   },
   {
-    "title": "האם מותר לטוס לדובאי? (מתוך שיעורו היומי של הדיין הרב אבישי טהרני שליט\"א)",
-    "url": "https://www.youtube.com/watch?v=PKnIJBlZMMM",
-    "category": "כללי",
-    "type": "video",
-    "upload_date": "20201210",
-    "subcategory": "מוסר והשקפה"
-  },
-  {
     "title": "מקום הנחת נר חנוכה, וכיצד ידליק בערב שבת? ¤ הדיין הרב אבישי טהרני שליט\"א ¤ (כ\"ד כסלו - 10.12.20)",
     "url": "https://www.youtube.com/watch?v=6f2Pxb3xV-k",
     "category": "כללי",
     "type": "video",
     "upload_date": "20201210",
     "subcategory": "כללי - שונות"
+  },
+  {
+    "title": "האם מותר לטוס לדובאי? (מתוך שיעורו היומי של הדיין הרב אבישי טהרני שליט\"א)",
+    "url": "https://www.youtube.com/watch?v=PKnIJBlZMMM",
+    "category": "כללי",
+    "type": "video",
+    "upload_date": "20201210",
+    "subcategory": "מוסר והשקפה"
   },
   {
     "title": "סגולות כוונות וסדר הדלקת נרות חנוכה ¤ הדיין הרב אבישי טהרני שליט\"א ¤ כ\"ג כסלו תשפ\"א - 09.12.20",
@@ -2390,13 +2417,5 @@
     "type": "video",
     "upload_date": "20190710",
     "subcategory": "הלכות ברכות - ברכת הראיה (או\"ח רכח)"
-  },
-  {
-    "title": "מה היה מיוחד בפך השמן שהיונים לא מצאו אותו? ¤ הדיין הרב אבישי טהרני ¤ י\"ג כסלו תשפ\"ז (23.11.2026)",
-    "url": "https://www.youtube.com/watch?v=1gLIP3vgus8",
-    "category": "כללי",
-    "type": "video",
-    "upload_date": null,
-    "subcategory": "כללי - שונות"
   }
 ]

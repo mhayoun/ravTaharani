@@ -13,6 +13,8 @@ export interface ArchiveItem {
   /** Site path of a frame grabbed from a Drive video (public/thumbnails/,
    * made by code_python/drive_sync.py); YouTube videos use YouTube's own */
   thumbnail?: string | null;
+  /** A YouTube Short - a vertical (9:16) clip */
+  short?: boolean;
   pages?: number | null;
   format?: string;
   author?: string | null;
